@@ -1,6 +1,6 @@
-# Python Programming Assignment - Lectures 1 & 2
+# Python Programming Assignment - Lectures 1, 2 & 3
 
-This repository contains the complete solutions for the assignments of **Lectures 1 and 2** of the Python Programming course. The tasks cover foundational concepts including basic output, user input, data type conversion, arithmetic and assignment operators, comparison operators, and boolean logic.
+This repository contains the complete solutions for the assignments of **Lectures 1, 2, and 3** of the Python Programming course. The tasks cover foundational concepts, operators, and advance into control flow, loops, and data structures.
 
 ## Table of Contents
 - [Assignment Overview](#assignment-overview)
@@ -16,45 +16,36 @@ The goal of this assignment is to build strong programming fundamentals by pract
 * Using print formatting, variables, and handling data type casting (`int`, `float`).
 * Performing arithmetic calculations and utilizing assignment operators (`+=`, `-=`, `*=`).
 * Evaluating comparison and logical operators (`and`, `or`, `not`) to produce boolean results.
-* Writing dynamic scripts effectively without relying on control flow statements (`if-else`).
+* Implementing conditional branching (`if`, `elif`, `else`) and looping constructs (`for`, `while`).
+* Managing collections and data structures (Lists, Dictionaries, etc.) introduced in Lecture 3.
 
 ---
 
 ## Tasks & Programs Completed
 
-The assignment addresses the following practical programming challenges across both lectures:
+The assignment addresses practical programming challenges across all three lectures:
 
-### 1. Basic Arithmetic & Input/Output
+### 1. Basic Arithmetic & Input/Output (Lecture 1)
 * **Input Sum & Type Checker:** Prompts for two numbers, converts them to floats, calculates their sum, and prints both the result and its data type.
-* **Simple Calculator:** Takes two numbers and prints their sum, difference, product, and division.
+* **Simple Calculator & Exponent Tool:** Takes user numbers to perform arithmetic operations and square calculations.
 * **Shopping Discount Calculator:** Computes the final price of an item after applying a user-specified discount percentage.
-* **Exponent Calculator:** Takes a number input and calculates its square.
 
-### 2. Assignment Operators & State Tracking
-* **Bank Account Balance:** Starts with an initial balance and updates it using `+=` based on user deposits.
-* **Water Tank Level:** Reduces a 500-liter tank capacity using `-=` based on water usage.
-* **Points Game:** Modifies a base point system (`50 points`) dynamically using user input.
-* **Basic Salary Increment Calculator:** Calculates a percentage-based bonus and updates the salary using `+=`.
-* **Simple E-Wallet Recharge and Spending:** Manages a wallet balance through multiple sequential additions and deductions using assignment operators, concluding with a range check (`> 500` and `< 5000`).
+### 2. Assignment Operators & Logic (Lecture 2)
+* **Bank Account & E-Wallet Tracker:** Manages balances dynamically using assignment operators (`+=`, `-=`).
+* **Vote Eligibility & Password Checkers:** Evaluates user inputs for valid conditions using comparison and logical operators (`and`, `or`, `not`).
+* **Gym Membership Calculator:** Computes total costs and applies coupon discounts without conditional blocks.
 
-### 3. Comparisons & Boolean Logic
-* **String & Integer Equality Checks:** Compares `"apple"` with `"Apple"` and verifies if an integer input equals `100`.
-* **Integer Greater-Than Comparison:** Compares two user-provided numbers.
-* **Vote Eligibility Checker:** Evaluates if a user's age is 18 or older (`True`/`False`).
-* **Password Match Checker:** Compares a set password with an input attempt.
-* **Holiday & Festival Discount Checker:** Uses logical `or` to check if a holiday or festival condition is met.
-* **Divisibility Check:** Verifies if the first number divides the second number evenly without a remainder.
-* **Logical Form Filling Checker:** Combines photo upload, ID upload, and signature status using pure boolean logic (`and`) without `if-else` statements.
-
-### 4. Advanced Calculators (Pure Logic)
-* **Gym Membership Fee Calculator:** Computes total costs based on registration fees, monthly fees, and duration, applying a 10% discount multiplier (`*= 0.9`) via boolean evaluation if a coupon is present—entirely without conditional blocks.
+### 3. Control Flow & Data Structures (Lecture 3)
+* **Conditional Branching:** Implemented robust `if-elif-else` structures for grade evaluation, login authentication, and categorization tasks.
+* **Loops & Iteration:** Utilized `for` and `while` loops for repeating tasks, processing sequences, and generating number series.
+* **Collections & Trackers:** Managed data efficiently using Python lists and dictionaries (e.g., shopping carts, grocery stock trackers, and playlist management).
 
 ---
 
 ## How to Run
 
 1. Ensure you have Python installed on your system.
-2. Clone this repository or download the Python files.
+2. Clone this repository or download the task files (`.py` or `.ipynb`).
 3. Run any script via your terminal or command prompt:
    ```bash
    python script_name.py
